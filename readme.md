@@ -1,0 +1,1 @@
+Atividade Prática - Versionamento Semântico com Git e GitHub - Ana Julia Ferreira Rodrigues
